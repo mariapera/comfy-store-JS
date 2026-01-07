@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- font-awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- styles css -->
+  <link rel="stylesheet" href="styles.css" />
+  <title>Home | Comfy</title>
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar">
+    <div class="nav-center">
+      <!-- links -->
+      <div>
+        <button class="toggle-nav">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links">
+          <li>
+            <a href="index.html" class="nav-link">home</a>
+          </li>
+          <li>
+            <a href="products.html" class="nav-link">products</a>
+          </li>
+          <li>
+            <a href="about.html" class="nav-link">about</a>
+          </li>
+        </ul>
+      </div>
+      <!-- logo -->
+      <img src="./images/logo-white.svg" alt="logo" class="nav-logo">
+      <!-- cart icon -->
+      <div class="toggle-container">
+        <button class="toggle-cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+        <span class="cart-item-count">0</span>
+      </div>
+    </div>
+  </nav>
+  <!-- end of navbar -->
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="hero-container">
+      <h1 class="text-slanted"> Rest, relax, unwind</h1>
+      <h3>Embrace your choices - we do</h3>
+      <a href="products.html" class="hero-btn">Show now</a>
+    </div>
+  </section>
+  <!-- end of hero -->
+
+  <!-- sidebar -->
+  <div class="sidebar-overlay">
+    <aside class="sidebar">
+      <!-- close -->
+      <button class="sidebar-close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <!-- links -->
+      <ul class="sidebar-links">
+        <li>
+          <a href="index.html" class="sidebar-link">
+            <i class="fa-solid fa-house"></i>
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="products.html" class="sidebar-link">
+            <i class="fa-solid fa-couch"></i>
+            Products
+          </a>
+        </li>
+        <li>
+          <a href="about.html" class="sidebar-link">
+            <i class="fa-solid fa-book"></i>
+            About
+          </a>
+        </li>
+      </ul>
+    </aside>
+  </div>
+  <!-- end of sidebar -->
+
+  <!-- cart -->
+  <div class="cart-overlay">
+    <aside class="cart">
+      <!-- close -->
+      <button class="cart-close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <header>
+        <h3 class="text-slanted">Your bag</h3>
+      </header>
+      <!-- items -->
+      <div class="cart-items"></div>
+      <footer>
+        <h3 class="cart-total text-slanted">
+          Total: $12.99
+        </h3>
+        <button class="cart-checkout btn">Checkout</button>
+      </footer>
+    </aside>
+  </div>
+  <!-- end of cart -->
+
+  <!-- featured -->
+  <section class="featured section">
+    <div class="title">
+      <h2><span>/</span> Featured</h2>
+    </div>
+    <div class="section-center featured-center">
+      <div class="section-loading">
+        <h2>Loading...</h2>
+      </div>
+      <!-- single product -->
+    </div>
+    <a href="./products.html" class="btn">All products</a>
+  </section>
+  <!-- end of featured -->
+
+  <script type="module" src="index.js"></script>
+</body>
+
+</html>

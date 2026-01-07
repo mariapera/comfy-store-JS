@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Single Product</title>
+  <!-- font-awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- styles css -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar page">
+    <div class="nav-center">
+      <!-- links -->
+      <div>
+        <button class="toggle-nav">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links">
+          <li>
+            <a href="index.html" class="nav-link">home</a>
+          </li>
+          <li>
+            <a href="products.html" class="nav-link">products</a>
+          </li>
+          <li>
+            <a href="about.html" class="nav-link">about</a>
+          </li>
+        </ul>
+      </div>
+      <!-- logo -->
+      <img src="./images/logo-black.svg" alt="logo" class="nav-logo">
+      <!-- cart icon -->
+      <div class="toggle-container">
+        <button class="toggle-cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+        <span class="cart-item-count">0</span>
+      </div>
+    </div>
+  </nav>
+  <!-- end of navbar -->
+
+  <!-- hero -->
+  <section class="page-hero">
+    <div class="section-center">
+      <h3 class="page-hero-title">Home / Single product</h3>
+    </div>
+  </section>
+  <!-- end of hero -->
+
+  <!-- sidebar -->
+  <div class="sidebar-overlay">
+    <aside class="sidebar">
+      <!-- close -->
+      <button class="sidebar-close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <!-- links -->
+      <ul class="sidebar-links">
+        <li>
+          <a href="index.html" class="sidebar-link">
+            <i class="fa-solid fa-house"></i>
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="products.html" class="sidebar-link">
+            <i class="fa-solid fa-couch"></i>
+            Products
+          </a>
+        </li>
+        <li>
+          <a href="about.html" class="sidebar-link">
+            <i class="fa-solid fa-book"></i>
+            About
+          </a>
+        </li>
+      </ul>
+    </aside>
+  </div>
+  <!-- end of sidebar -->
+
+  <!-- cart -->
+  <div class="cart-overlay">
+    <aside class="cart">
+      <!-- close -->
+      <button class="cart-close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <header>
+        <h3 class="text-slanted">Your bag</h3>
+      </header>
+      <!-- items -->
+      <div class="cart-items">
+        <!-- <article class="cart-item">
+          <img src="./images/main-bcg.jpeg" alt="name" class="cart-item-img">
+          <div>
+            <h3 class="cart-item-name">Couch</h3>
+            <p class="cart-item-price">$9.99</p>
+            <button class="cart-item-remove-btn">remove</button>
+          </div>
+          <div>
+            <button class="cart-item-increase-btn">
+              <i class="fa-solid fa-chevron-up"></i>
+            </button>
+            <p class="cart-item-amount">1</p>
+            <button class="cart-item-decrease-btn">
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+          </div>
+        </article> -->
+      </div>
+      <footer>
+        <h3 class="cart-total text-slanted">
+          Total: $12.99
+        </h3>
+        <button class="cart-checkout btn">Checkout</button>
+      </footer>
+    </aside>
+  </div>
+  <!-- end of cart -->
+
+  <!-- single product info -->
+  <section class="single-product">
+    <div class="single-product-center section-center">
+      <img src="./images/main-bcg.jpeg" alt="image" class="single-product-img img">
+      <article class="single-product-info">
+        <div>
+          <h2 class="single-product-title">Couch</h2>
+          <p class="single-product-company text-slanted">by IKEA</p>
+          <p class="single-product-price">$9.99</p>
+          <div class="single-product-colors"></div>
+          <p class="single-product-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate
+            expedita omnis ut ullam molestias quo? Consequuntur hic veritatis repudiandae iure, culpa quod saepe harum
+            voluptates illum expedita officiis debitis dolorem, distinctio corporis accusamus officia ad alias nesciunt.
+            Quo, exercitationem beatae!</p>
+          <button class="addToCartBtn btn">Add to cart</button>
+        </div>
+      </article>
+    </div>
+  </section>
+  <!-- end of single product info -->
+
+  <div class="page-loading">
+    <h2>Loading...</h2>
+  </div>
+
+  <script type="module" src="./src/pages/product.js"></script>
+</body>
+
+</html>
