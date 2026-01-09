@@ -4,9 +4,9 @@ import '../cart/toggleCart.js'
 import '../cart/setupCart.js'
 
 //  filter imports
-import setupSearch from '../filters/search.js'
-import setupCompanies from '../filters/companies.js'
-import setupPrice from '../filters/price.js'
+import setupSearch from '../filters/setupSearch.js'
+import setupCompanies from '../filters/setupCompanies.js'
+import setupPrice from '../filters/setupPrice.js'
 
 // specific imports
 import { setupStore, store } from '../store.js'

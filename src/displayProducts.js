@@ -33,5 +33,4 @@ const display = (items, elementDOM, filters) => {
 
 }
 
-
 export default display

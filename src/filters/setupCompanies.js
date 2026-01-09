@@ -13,8 +13,7 @@ const setupCompanies = store => {
 		const companyBtn = e.target
 		if (companyBtn.classList.contains('company-btn')) {
             let newStore = []
-			if (companyBtn.textContent.toLowerCase() === 'all') {
-				
+			if (companyBtn.textContent.toLowerCase() === 'all') {	
                 newStore = [...store]
 			} else {
 				newStore = store.filter(

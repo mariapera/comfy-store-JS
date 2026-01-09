@@ -8,8 +8,8 @@ import { singleProductUrl, getElement, formatPrice } from '../utils.js'
 
 // selections
 const loading = getElement('.page-loading')
-const centerDOM = getElement('.single-product-center')
 const pageTitleDOM = getElement('.page-hero-title')
+const centerDOM = getElement('.single-product-center')
 const imgDOM = getElement('.single-product-img')
 const titleDOM = getElement('.single-product-title')
 const companyDOM = getElement('.single-product-company')
