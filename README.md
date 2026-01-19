@@ -47,6 +47,10 @@ comfy-store/
 ## API
 The application fetches product data from an external API (check `fetchProducts.js` for details).
 
+## Webpage
+
+You can visit my app [here](https://comfy-store-js-web.netlify.app).
+
 ## Screenshots
 
 ![Comfy Store Homepage](images/comfy_JS-1.png)
