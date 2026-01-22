@@ -2,7 +2,7 @@
 
 ## Project Description
 
-Comfy Store is a modern e-commerce website for furniture, built using pure JavaScript, HTML, and CSS. The application offers product browsing, cart functionality, filtering, and responsive design.
+Comfy Store is a modern e-commerce website for furniture, built using pure JavaScript, HTML, and CSS. The application offers product browsing, cart functionality, filtering and responsive design.
 
 ### Main Features:
 - **Product Browsing**: Displaying featured products on the homepage
